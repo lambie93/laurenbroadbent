@@ -130,13 +130,20 @@ footer {
 #box2{
   background-color: black;
 }
-
 #box3{
+    background-color: black;
 
 }
-
 #box4{
     background-color: #317832;
+}
+
+#box5{
+    background-color: #e8d0a8;
+}
+
+#box6{
+    background-color: #b7610a;
 }
 .Participated{
   display: flex;
